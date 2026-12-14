@@ -10,7 +10,7 @@ Two machines, on purpose:
 | | |
 |---|---|
 | `cmk` | A Checkmk site, already installed and started |
-| `host` | A plain Linux machine with systemd — where you work, and what Checkmk monitors |
+| `rmk` | A plain Linux machine with systemd — where you work, and what Checkmk monitors |
 
 In a real setup the monitoring server and the monitored host are never the same
 computer, and everything from module 2 onwards depends on them being separate.
@@ -18,6 +18,19 @@ computer, and everything from module 2 onwards depends on them being separate.
 **Checkmk is preinstalled because installing Checkmk is not what this course
 teaches.** Everything that is — RCC, the Checkmk agent, the Robotmk scheduler —
 you install yourself, with the same commands you would use at work.
+
+## Reaching Checkmk
+
+The desktop opens right away; Checkmk needs another one to two minutes to start.
+When it is ready, it opens in a new browser tab by itself. If your browser blocks
+that tab, open the **PORTS** tab in VS Code and click the globe icon next to
+**Checkmk** (port 5000). Until Checkmk is ready, port 5000 is not listed there.
+
+Log in as `cmkadmin` with the password `cmk`.
+
+> **Note:** This lab hides the standard services of the monitored host, for example
+> CPU, Memory and Filesystem. After a service discovery, Checkmk shows only the services
+> that are important for this course.
 
 ## Before you start
 
@@ -93,6 +106,6 @@ Also try the other [RF example suites](https://github.com/elabit/robotmk-starter
 >
 > **This repository is automatically synced from [elabit/robotmk-starter](https://github.com/elabit/robotmk-starter/tree/main/labs/rmk-quickstart).**
 > Do not edit files here directly — changes will be overwritten on the next sync.
-> Last sync: [`8431eda`](https://github.com/elabit/robotmk-starter/commit/8431eda8e9be63d2fbb3ac7f3a51ad9ee1bc4e57)
+> Last sync: [`53dd526`](https://github.com/elabit/robotmk-starter/commit/53dd526ca6874bae73595ed79f738b9f173a6e5f)
 
 ---
